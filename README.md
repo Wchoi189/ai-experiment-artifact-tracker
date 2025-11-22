@@ -1,6 +1,6 @@
-# Experiment Tracker
+# AI Experiment Artifact Tracker
 
-A robust, AI-Agent-integrated experiment tracking system that transforms chaotic experimental workflows into systematic, reusable knowledge assets.
+A personal utility for experimenting with Information Retrieval, OCR, and LLM prompting techniques.
 
 ## Features
 

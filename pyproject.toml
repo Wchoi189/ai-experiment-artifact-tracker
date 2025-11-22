@@ -3,9 +3,9 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "experiment-tracker"
+name = "ai-experiment-artifact-tracker"
 version = "0.1.0"
-description = "A robust, AI-Agent-integrated experiment tracking system"
+description = "A personal utility for experimenting with Information Retrieval, OCR, and LLM prompting techniques."
 readme = "README.md"
 requires-python = ">=3.8"
 classifiers = [
@@ -16,8 +16,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yourusername/experiment-tracker"
-Repository = "https://github.com/yourusername/experiment-tracker.git"
+Homepage = "https://github.com/Wchoi189/ai-experiment-artifact-tracker"
+Repository = "https://github.com/Wchoi189/ai-experiment-artifact-tracker.git"
 
 [tool.setuptools.packages.find]
 where = ["src"]
